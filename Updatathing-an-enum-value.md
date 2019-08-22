@@ -35,7 +35,7 @@ func incrementCount(_ state: inout State, by increment: Int) {
 }
 ```
 
-The case subscript can in fact update the associated value of an enum case, when the instance actually match the case.
+The case subscript can in fact update the associated value of an enum case, when the instance actually match the case pattern.
 
 ```swift
 var state: State = .count(0)
