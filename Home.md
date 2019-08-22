@@ -44,7 +44,7 @@ default: ...
 In those cases where we are interested in just one case in our algorithm is somewhat upsetting to see a switch with only one case and a default.
 
 Even more, negations with this pattern are equally bad to read
-```
+```swift
 // all cases except bla
 switch enumCase {
 case .bar, .baz: ...
